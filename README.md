@@ -30,13 +30,13 @@ admin filters and a few management commands.
 The package is not published on PyPI. Install it from GitHub, pinned to a release tag:
 
 ```bash
-pip install "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+pip install "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 or, with uv:
 
 ```bash
-uv add "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+uv add "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 Add the package to `INSTALLED_APPS`. It has no models of its own, but this is what makes its template tags,
@@ -54,7 +54,7 @@ django-filebrowser) and only work when those are installed; the table below list
 `rendervariations_safe` command needs `progressbar2`, which you can pull in with an extra:
 
 ```bash
-pip install "og-django-utils[progressbar] @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+pip install "og-django-utils[progressbar] @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 ## What's inside
@@ -96,12 +96,12 @@ class Order(models.Model):
 ```
 
 ```python
-OrderStatus.PAID              # 1
-OrderStatus.choices           # [(0, "New"), (1, "Paid"), (2, "SHIPPED")]
-OrderStatus.names             # {0: "New", 1: "Paid", 2: "SHIPPED"}
-OrderStatus.name(1)           # "Paid"
-OrderStatus.named("Paid")     # 1 (None if there is no such name)
-list(OrderStatus)             # [0, 1, 2]
+OrderStatus.PAID  # 1
+OrderStatus.choices  # [(0, "New"), (1, "Paid"), (2, "SHIPPED")]
+OrderStatus.names  # {0: "New", 1: "Paid", 2: "SHIPPED"}
+OrderStatus.name(1)  # "Paid"
+OrderStatus.named("Paid")  # 1 (None if there is no such name)
+list(OrderStatus)  # [0, 1, 2]
 ```
 
 With Django REST framework installed, `og_django_utils.utils.serializers` provides two fields:
@@ -366,17 +366,8 @@ CI on GitHub Actions runs the test matrix and the lint checks for every pull req
 
 ### Front-end assets
 
-The compiled `progressive-images.js` and `.css` in `og_django_utils/static/` are committed. Their sources
-(CoffeeScript and SCSS) are in `frontend_src/`, and they are built with a legacy Grunt + Compass setup:
-
-```bash
-cd frontend_src
-npm install
-npx grunt coffee:compile compass:main:compile
-```
-
-Compass is no longer maintained. For small changes it is usually easier to edit the compiled files and the
-sources by hand and keep them in sync.
+`og_django_utils/static/og_django_utils/js/progressive-images.js` and `css/progressive-images.css` are plain
+JavaScript and CSS with no build step: edit them directly.
 
 ## Changelog
 

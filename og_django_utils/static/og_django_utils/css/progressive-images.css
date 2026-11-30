@@ -3,7 +3,6 @@
  * Copyright (C) 2016-17 Ashish. MIT licensed, see THIRD_PARTY_NOTICES.md.
  * Modifications copyright (c) Order Group sp. z o.o., BSD 3-Clause License.
  */
-/* line 1, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive {
   position: relative;
   background: #eeeeee;
@@ -12,7 +11,6 @@
   width:100%;
   height:100%;
 }
-/* line 7, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive img.target {
   position: absolute;
   top: 0;
@@ -22,34 +20,28 @@
   opacity: 0;
   transition: all 0.4s ease-in-out;
 }
-/* line 16, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive .thumb-loaded {
   opacity: 1;
   filter: blur(10px);
   transform: scale(1);
 }
-/* line 21, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive .large-loaded {
   opacity: 1;
 }
-/* line 24, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive .thumb-hidden {
   opacity: 0;
 }
 
-/* line 30, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive__img {
   width: 100%;
   height: 100%;
   transform: translateZ(0);
 }
 
-/* line 36, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive--not-loaded {
   filter: blur(10px);
 }
 
-/* line 40, ../../../../frontend_src/styles/progressive-images.scss */
 .progressive--is-loaded {
   filter: blur(8px);
   animation: sharpen 0.5s both;
