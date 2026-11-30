@@ -72,7 +72,6 @@
       if (loader) {
         parent = el.parentNode;
         child = parent.querySelector(".svg-spinner");
-        setTimeout()
         child.style.display = 'none';
       }
       if (progressBar) {
