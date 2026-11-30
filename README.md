@@ -96,12 +96,12 @@ class Order(models.Model):
 ```
 
 ```python
-OrderStatus.PAID              # 1
-OrderStatus.choices           # [(0, "New"), (1, "Paid"), (2, "SHIPPED")]
-OrderStatus.names             # {0: "New", 1: "Paid", 2: "SHIPPED"}
-OrderStatus.name(1)           # "Paid"
-OrderStatus.named("Paid")     # 1 (None if there is no such name)
-list(OrderStatus)             # [0, 1, 2]
+OrderStatus.PAID  # 1
+OrderStatus.choices  # [(0, "New"), (1, "Paid"), (2, "SHIPPED")]
+OrderStatus.names  # {0: "New", 1: "Paid", 2: "SHIPPED"}
+OrderStatus.name(1)  # "Paid"
+OrderStatus.named("Paid")  # 1 (None if there is no such name)
+list(OrderStatus)  # [0, 1, 2]
 ```
 
 With Django REST framework installed, `og_django_utils.utils.serializers` provides two fields:
