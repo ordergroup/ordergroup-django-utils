@@ -2,13 +2,20 @@ import sys
 import traceback
 from multiprocessing import Pool, cpu_count
 
-import progressbar
 from django.apps import apps
 from django.core.files.storage import default_storage
 from django.core.management import BaseCommand, CommandError
 
 from og_django_utils.progressive_images.fields import ProgressiveImageFieldFile
 from og_django_utils.utils.storage import get_storage_class
+
+try:
+    import progressbar
+except ImportError as e:
+    raise ImportError(
+        "rendervariations_safe requires the progressbar2 package. "
+        'Install it with: pip install "og-django-utils[progressbar]"'
+    ) from e
 
 try:
     import resource

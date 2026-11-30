@@ -1,6 +1,5 @@
 from decimal import Decimal
 
-import six
 from django.conf import settings
 from django.template import Library
 from django.utils.safestring import mark_safe
@@ -17,6 +16,9 @@ register = Library()
 
 
 def get_image_variation(image, variation, webp=False):
+    if not image:
+        # No file (empty field or None): let the caller fall back to `default_image`
+        return None
     if not use_filebrowser:
         return getattr(image, variation)
     if not hasattr(image, "path"):
@@ -42,7 +44,7 @@ def prepare_tag_context(
 ):
     data_params = []
     webp_enabled = kwargs.get("webp_enabled")
-    for param_name, value in six.iteritems(kwargs):
+    for param_name, value in kwargs.items():
         if param_name.startswith("data_"):
             param_name = param_name.replace("_", "-")
             if type(value) not in [int, float, Decimal]:

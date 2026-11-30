@@ -1,16 +1,12 @@
 import os
 from uuid import uuid4
 
-import six
 from django.conf import settings
 from django.utils.deconstruct import deconstructible
 from django.utils.text import slugify
 
 
 def normalize_polish_chars(text):
-    if six.PY2:
-        if type(text) is not six.text_type:
-            text = six.text_type(text, "utf-8")
     trans_tab = {
         "ą": "a",
         "ć": "c",

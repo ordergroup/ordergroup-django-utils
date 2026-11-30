@@ -45,7 +45,7 @@ class UserCustomPermissionMixin:
     def has_custom_perm(self, perm):
         if len(perm.split(".")) == 1 or not perm.startswith(APP_LABEL):
             perm = APP_LABEL + "." + perm
-            return self.has_perm(perm)
+        return self.has_perm(perm)
 
     def custom_permissions(self):
         return CustomPermission.objects.filter(user=self)

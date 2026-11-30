@@ -9,4 +9,4 @@ class CustomPermissions(AppConfig):
     verbose_name = "OG Django Custom Permissions"
 
     def ready(self):
-        post_migrate.connect(create_permissions)
+        post_migrate.connect(create_permissions, sender=self)

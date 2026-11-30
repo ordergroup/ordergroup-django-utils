@@ -1,4 +1,3 @@
-import six
 from django.conf import settings
 from django.contrib.auth.decorators import user_passes_test
 from django.core.exceptions import PermissionDenied
@@ -13,7 +12,7 @@ def permission_required_extended(perm, login_url=None, raise_exception=False, ra
     """
 
     def check_perms(user):
-        if isinstance(perm, six.string_types):
+        if isinstance(perm, str):
             perms = (perm,)
         else:
             perms = perm
@@ -22,8 +21,7 @@ def permission_required_extended(perm, login_url=None, raise_exception=False, ra
             return True
         # In case the 403 handler should be called raise the exception
         if raise_exception:
-            is_authenticated = user.is_authenticated() if callable(user.is_authenticated) else user.is_authenticated
-            if not raise_exception_for_users_only or is_authenticated:
+            if not raise_exception_for_users_only or user.is_authenticated:
                 raise PermissionDenied
         # As the last resort, show the login form
         return False
