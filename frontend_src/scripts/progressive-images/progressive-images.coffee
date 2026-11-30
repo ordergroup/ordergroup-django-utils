@@ -1,3 +1,9 @@
+###!
+ * Adapted from progressively - https://github.com/thinker3197/progressively
+ * Copyright (C) 2016-17 Ashish. MIT licensed, see THIRD_PARTY_NOTICES.md.
+ * Modifications copyright (c) Order Group sp. z o.o., BSD 3-Clause License.
+###
+
 ((root, factory) ->
     if typeof define == 'function' and define.amd
         define ->

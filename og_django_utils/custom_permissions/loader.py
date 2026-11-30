@@ -17,7 +17,7 @@ def create_permissions(**kwargs):
     permissions_list = []
     custom_permissions_module = getattr(settings, "CUSTOM_PERMISSIONS_MODULE", None)
     if custom_permissions_module:
-        module = import_module(settings.custom_permissions_module)
+        module = import_module(custom_permissions_module)
         permissions_list += getattr(module, "CUSTOM_PERMISSIONS", [])
 
     for app_name in settings.INSTALLED_APPS:

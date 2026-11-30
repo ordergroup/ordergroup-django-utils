@@ -26,3 +26,17 @@ def test_stdimage_compatibility():
     from stdimage.models import StdImageField
 
     assert StdImageField is not None
+
+
+def test_version_matches_installed_metadata():
+    """__version__ is the single source of the package version"""
+    from importlib.metadata import version
+
+    assert og_django_utils.__version__ == version("og-django-utils")
+
+
+def test_templates_render_with_package_installed():
+    """Every templatetags module must import, or all template rendering breaks"""
+    from django.template import engines
+
+    assert engines["django"].from_string("ok").render({}) == "ok"
