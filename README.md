@@ -366,17 +366,8 @@ CI on GitHub Actions runs the test matrix and the lint checks for every pull req
 
 ### Front-end assets
 
-The compiled `progressive-images.js` and `.css` in `og_django_utils/static/` are committed. Their sources
-(CoffeeScript and SCSS) are in `frontend_src/`, and they are built with a legacy Grunt + Compass setup:
-
-```bash
-cd frontend_src
-npm install
-npx grunt coffee:compile compass:main:compile
-```
-
-Compass is no longer maintained. For small changes it is usually easier to edit the compiled files and the
-sources by hand and keep them in sync.
+`og_django_utils/static/og_django_utils/js/progressive-images.js` and `css/progressive-images.css` are plain
+JavaScript and CSS with no build step: edit them directly.
 
 ## Changelog
 

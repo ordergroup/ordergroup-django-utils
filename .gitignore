@@ -1,7 +1,5 @@
 /.idea
 .idea
-.sass-cache
-node_modules
 venv
 .venv
 *.pyc
@@ -10,8 +8,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-frontend/.sass-cache
-frontend/node_modules
 public/auto_collected
 *.sql
 logs

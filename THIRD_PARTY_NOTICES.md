@@ -9,10 +9,8 @@ own license.
 The progressive image loading script and styles are adapted from
 [progressively](https://github.com/thinker3197/progressively):
 
-- `frontend_src/scripts/progressive-images/progressive-images.coffee`
-- `frontend_src/styles/progressive-images.scss`
-- `og_django_utils/static/og_django_utils/js/progressive-images.js` (compiled)
-- `og_django_utils/static/og_django_utils/css/progressive-images.css` (compiled)
+- `og_django_utils/static/og_django_utils/js/progressive-images.js`
+- `og_django_utils/static/og_django_utils/css/progressive-images.css`
 
 ```
 MIT License
