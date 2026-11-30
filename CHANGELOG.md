@@ -3,6 +3,21 @@
 All notable changes to this project are documented here. The project follows
 [Semantic Versioning](https://semver.org/).
 
+## 2.0.1 - 2026-11-30
+
+### Fixed
+
+- `progressive-images.js`: removed a stray `setTimeout()` call that threw a `TypeError` in `removeLoader`, so the
+  spinner of images rendered with `loader=True` was never hidden.
+
+### Changed
+
+- Removed the obsolete Grunt, Compass and CoffeeScript build in `frontend_src/`. The CoffeeScript source was
+  older than the shipped JavaScript, which had been fixed by hand, so the static JS and CSS are now the source
+  and are edited directly.
+- Upgraded all locked development and test dependencies in `uv.lock`. This does not change what projects
+  using the package install.
+
 ## 2.0.0 - 2026-11-30
 
 ### Breaking changes

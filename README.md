@@ -30,13 +30,13 @@ admin filters and a few management commands.
 The package is not published on PyPI. Install it from GitHub, pinned to a release tag:
 
 ```bash
-pip install "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+pip install "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 or, with uv:
 
 ```bash
-uv add "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+uv add "og-django-utils @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 Add the package to `INSTALLED_APPS`. It has no models of its own, but this is what makes its template tags,
@@ -54,7 +54,7 @@ django-filebrowser) and only work when those are installed; the table below list
 `rendervariations_safe` command needs `progressbar2`, which you can pull in with an extra:
 
 ```bash
-pip install "og-django-utils[progressbar] @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.0"
+pip install "og-django-utils[progressbar] @ git+https://github.com/ordergroup/ordergroup-django-utils.git@v2.0.1"
 ```
 
 ## What's inside
