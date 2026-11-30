@@ -7,7 +7,8 @@ authors = [
 ]
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "BSD License"}
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 classifiers = [
     "Framework :: Django",
     "Framework :: Django :: 4.2",
@@ -17,7 +18,6 @@ classifiers = [
     "Framework :: Django :: 6.0",
     "Framework :: Django :: 6.1",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: BSD License",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
@@ -91,11 +91,12 @@ include = [
     "/og_django_utils",
     "/tests",
     "/LICENSE",
+    "/THIRD_PARTY_NOTICES.md",
     "/README.md",
     "/CHANGELOG.md",
     "/pyproject.toml",
 ]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
